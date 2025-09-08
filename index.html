@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tanvi's Portfolio</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #222;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+      color: #f39c12;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      font-size: 2em;
+      margin-bottom: 15px;
+      color: #222;
+      border-bottom: 2px solid #f39c12;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .about-me p {
+      font-size: 1.2em;
+      margin-bottom: 15px;
+    }
+
+    .highlight {
+      color: #f39c12;
+      font-weight: bold;
+    }
+
+    /* Skills vertical list */
+    .skills ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .skills li {
+      background-color: #f39c12;
+      color: #fff;
+      padding: 10px 15px;
+      border-radius: 5px;
+      font-weight: bold;
+      font-size: 1em;
+      width: 150px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .skills li:hover {
+      transform: scale(1.05);
+    }
+
+    /* Projects */
+    .projects .project-item {
+      background-color: #fff;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-left: 5px solid #f39c12;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .projects .project-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .projects .project-item h3 {
+      margin-top: 0;
+      color: #222;
+    }
+
+    /* Contact form */
+    .contact form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .contact input, .contact textarea {
+      padding: 10px;
+      font-size: 1em;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      width: 100%;
+      resize: none;
+    }
+
+    .contact button {
+      padding: 12px;
+      background-color: #f39c12;
+      color: #fff;
+      border: none;
+      font-size: 1em;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: background-color 0.3s ease;
+    }
+
+    .contact button:hover {
+      background-color: #e67e22;
+    }
+
+    /* Contact info */
+    .contact-info {
+      margin-top: 20px;
+      font-size: 1.1em;
+      font-weight: bold;
+      color: #222;
+    }
+
+    .contact-info a {
+      color: #f39c12;
+      text-decoration: none;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Tanvi Naryal</h1>
+    <p>AI/ML Enthusiast</p>
+  </header>
+
+  <!-- About Me -->
+  <section class="about-me">
+    <h2>About Me</h2>
+    <p>Hi! I'm <span class="highlight">Tanvi</span>, an 18-year-old aspiring <span class="highlight">Artificial Intelligence and Machine Learning (AI/ML)</span> enthusiast.  
+    I enjoy building projects that solve real-world problems and exploring new technologies.</p>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Python</li>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+    </ul>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects">
+    <h2>Projects</h2>
+    <div class="project-item">
+      <h3>Portfolio Website</h3>
+      <p>A personal portfolio website showcasing my skills, projects, and contact information. Designed with responsive layout and modern UI.</p>
+    </div>
+    <div class="project-item">
+      <h3>Data Analysis using NumPy</h3>
+      <p>Performed data analysis on patients’ data using <span class="highlight">Python and NumPy</span> to extract insights and visualize trends effectively.</p>
+    </div>
+  </section>
+
+  <!-- Contact Me -->
+  <section class="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <div class="contact-info">
+      <p>Email: <span class="highlight">tanvinaryal914@gmail.com</span></p>
+      <p>GitHub: <span class="highlight"><a href="https://github.com/tanvinaryal" target="_blank">https://github.com/tanvinaryal</a></span></p>
+    </div>
+  </section>
+
+</body>
+</html>
